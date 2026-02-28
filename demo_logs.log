@@ -1,0 +1,6 @@
+2025-02-10T08:05:33Z WARN kernel: [UFW BLOCK] SRC=185.220.101.34 DPT=22
+2025-02-10T08:06:01Z ERROR sshd: Failed password for root from 185.220.101.34
+2025-02-10T08:06:03Z ERROR sshd: Failed password for admin from 185.220.101.34
+2025-02-10T08:10:56Z ERROR backup.sh: Backup FAILED exit code 12
+2025-02-10T09:00:16Z ERROR certbot: Failed to renew certificate
+2025-02-10T09:15:00Z CRITICAL kernel: Out of memory: Killed process 1847 (java)
